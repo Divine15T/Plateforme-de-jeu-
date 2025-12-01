@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KU SAKANA</title>
+    <link rel="stylesheet" href="en-tete.css">
+    <script src="scripy.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+  <header>
+        <div class="container-header">
+            <h1>KU SAKANA <br>Plateforme de jeu en ligne</h1>
+            <nav>
+                <a href="en-tete.html"><i class="fas fa-paint-brush"></i> ACCUEIL</a>
+                <a href="CATEGORIE.html"><i class="fas fa-book"></i> CATEGORIE</a>
+                <a href="SUPPORT.html"><i class="fas fa-user"></i> SUPPORT</a>
+                <a href="CONNEXIONS.HTML"><i class="fas fa-sign-in-alt"></i> CONNEXION</a>
+                <div class="profil-image">
+                    <img src="WhatsApp Image 2025-11-27 at 08.36.12.jpeg" alt="Logo KU SAKANA" class="logo-circulaire">
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="hero-content">
+            <h2>Bienvenue sur KU SAKANA</h2>
+            <p>Découvrez l'ultime plateforme de gaming où l'aventure n'a pas de limites. Rejoignez une communauté passionnée et vivez des expériences de jeu uniques.</p>
+            <div class="cta-buttons">
+                <a href="CONNEXIONS.HTML" class="cta-button">Commencer à Jouer</a>
+                <a href="CATEGORIE.html" class="cta-button secondary">Découvrir les Jeux</a>
+            </div>
+        </div>
+    </section>
+
+
+    <h1 style="text-align: center; margin-bottom: 30px; color: #ff4500;">Nos tendances</h1>
+    
+    <div class="carousel-container">
+        <div class="carousel auto-slide" id="carousel">
+            <div class="carousel-slide">
+                <img src="Rise of cultures.jpg" alt="Jeu d'aventure">
+                <div class="slide-content">
+                    <h3>Aventure Épique</h3>
+                    <p>Plongez dans des mondes fantastiques et vivez des aventures inoubliables</p>
+                </div>
+            </div>
+            <div class="carousel-slide">
+                <img src="extreme.jpg" alt="Jeu de sport">
+                <div class="slide-content">
+                    <h3>Sports Extrêmes</h3>
+                    <p>Affrontez vos amis dans des compétitions sportives endiablées</p>
+                </div>
+            </div>
+            <div class="carousel-slide">
+                <img src="Asphalt.jpg" alt="Jeu de course">
+                <div class="slide-content">
+                    <h3>Courses de voiture</h3>
+                    <p>Prenez le volant et ressentez l'adrénaline des courses à haute vitesse</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="carousel-nav">
+            <button class="carousel-btn prev" onclick="prevSlide()">❮</button>
+            <button class="carousel-btn next" onclick="nextSlide()">❯</button>
+        </div>
+
+        <div class="carousel-indicators">
+            <div class="indicator active" onclick="goToSlide(0)"></div>
+            <div class="indicator" onclick="goToSlide(1)"></div>
+            <div class="indicator" onclick="goToSlide(2)"></div>
+        </div>
+    </div>
+
+    <section class="features">
+        <div class="features-grid">
+            <div class="feature-card">
+                <div class="feature-icon">
+                    <i class="fas fa-gamepad"></i>
+                </div>
+                <h3>Jeux Variés</h3>
+                <p>Accédez à une vaste bibliothèque de jeux across tous les genres. De l'action aux stratégies, trouvez votre bonheur.</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">
+                    <i class="fas fa-users"></i>
+                </div>
+                <h3>Communauté Active</h3>
+                <p>Rejoignez des milliers de joueurs passionnés, participez à des tournois et créez des liens durables.</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">
+                    <i class="fas fa-bolt"></i>
+                </div>
+                <h3>Performance Optimale</h3>
+                <p>Profitez d'une expérience de jeu fluide avec des serveurs haute performance et une latence minimale.</p>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="footer-sections">
+            <div class="section">
+                <h4>A propos</h4>
+                <ul>
+                    <li><a href="">Contact: 066273591</a></li>
+                    <li><a href="">Logo de KU SAKANA</a></li>
+                    <li><a href="">Conditions d'utilisation</a></li>
+                    <li><a href="">Signaler contenu illicite</a></li>
+                </ul>
+            </div>
+            <div class="section">
+                <h4>Aides</h4>
+                <ul>
+                    <li><a href="">Centre d'aide KU SAKANA</a></li>
+                    <li><a href="">Questions fréquentes</a></li>
+                    <li><a href="">Boite à outils</a></li>
+                    <li><a href="">Documentation</a></li>
+                </ul>
+            </div>
+            <div class="section">
+                <h4>Compétences</h4>
+                <ul>
+                    <li><a href="">Langage HTML</a></li>
+                    <li><a href="">Langage CSS</a></li>
+                    <li><a href="">JavaScript</a></li>
+                    <li><a href="">Python</a></li>
+                </ul>
+            </div>
+            <div class="section">
+                <h4>Divers</h4>
+                <ul>
+                    <li><a href="">Comment vendre son jeu ?</a></li>
+                    <li><a href="">Comment jouer en ligne ?</a></li>
+                    <li><a href="">Comment télécharger un jeu ?</a></li>
+                    <li><a href="">Plateforme adaptée aux débutants</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-botton">
+            <p>© 2025 Le site KUSAKANA disponible sur toutes les plateformes. Tous droits réservés.</p>
+            <ul>
+                <li><a href="/mentions-legales">Mentions légales</a></li>
+                <li><a href="/contact">Contact: 066273591</a></li>
+                <li><a href="/politique-confidentialite">Politique de confidentialité</a></li>
+            </ul>
+            <div class="Social-icons">
+                <a href="https://facebook.com/Grace Ivinza"><i class="fab fa-facebook"></i></a>
+                <a href="https://youtube.com/@Divinemini"><i class="fab fa-youtube"></i></a>
+                <a href="https://instagram.com/divine.taty"><i class="fab fa-instagram"></i></a>
+                <a href="https://google.com/divinetaty15@gmail.com"><i class="fab fa-google-plus"></i></a>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
